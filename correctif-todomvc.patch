@@ -1,0 +1,39 @@
+diff --git a/examples/javascript-es5/dist/view.js b/examples/javascript-es5/dist/view.js
+index b343233..90a9168 100644
+--- a/examples/javascript-es5/dist/view.js
++++ b/examples/javascript-es5/dist/view.js
+@@ -113,7 +113,7 @@
+                 self.$main.style.display = self.$footer.style.display = parameter.visible ? "block" : "none";
+             },
+             toggleAll: function () {
+-                self.$toggleAll.checked = parameter.checked;
++                self.$toggleAllInput.checked = parameter.checked;
+             },
+             setFilter: function () {
+                 self._setFilter(parameter);
+diff --git a/examples/javascript-es5/src/view.js b/examples/javascript-es5/src/view.js
+index b343233..90a9168 100644
+--- a/examples/javascript-es5/src/view.js
++++ b/examples/javascript-es5/src/view.js
+@@ -113,7 +113,7 @@
+                 self.$main.style.display = self.$footer.style.display = parameter.visible ? "block" : "none";
+             },
+             toggleAll: function () {
+-                self.$toggleAll.checked = parameter.checked;
++                self.$toggleAllInput.checked = parameter.checked;
+             },
+             setFilter: function () {
+                 self._setFilter(parameter);
+diff --git a/examples/javascript-es6/src/template.js b/examples/javascript-es6/src/template.js
+index cf4cbd4..8deb96b 100644
+--- a/examples/javascript-es6/src/template.js
++++ b/examples/javascript-es6/src/template.js
+@@ -46,7 +46,7 @@ class Template {
+     show(data) {
+         let view = "";
+ 
+-        data.reverse().forEach((item, index) => {
++        data.forEach((item, index) => {
+             view += createTodoItem({
+                 id: item.id,
+                 title: escape(item.title),
